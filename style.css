@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto+Slab&display=swap');
+
+body {
+    font-family: 'Playfair Display', serif;
+    background: url('https://i.imgur.com/c0E02p3.jpeg') round center center fixed;
+    background-size: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+    color: #fff; /* texto blanco */
+    background-color: rgba(0,0,0,0); /* fondo negro semitransparente */
+    padding: 15px 30px; /* espacio alrededor del texto */
+    border-radius: 12px; /* bordes redondeados */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* sombra del texto */
+    display: inline-block; /* para que el fondo no ocupe todo el ancho */
+}
+
+/* h2 con fondo negro y texto blanco */
+h2 {
+    font-family: 'Roboto Slab', serif;
+    color: #fff;
+    background-color: #000;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px #222;
+    display: inline-block;
+}
+
+.section {
+    display: none;
+    animation: fadeIn 0.8s;
+}
+
+.bloque {
+    background: rgba(255,255,255,1);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-style: bold;
+    line-height: 1.6;
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+}
+
+button {
+    margin-top: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #525252;
+    color: #fff;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #c95b5b;
+}
+
+#poemaFinal {
+    background: rgba(255,255,255,0.95);
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-style: bold;
+}
+
+textarea {
+    width: 100%;
+    min-height: 80px;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}

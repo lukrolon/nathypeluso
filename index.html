@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nathy Peluso - Poema Interactivo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto+Slab&display=swap');
+
+body {
+    font-family: 'Playfair Display', serif;
+    background: url('https://i.imgur.com/c0E02p3.jpeg') round center center fixed;
+    background-size: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+    color: #DDDDDD;
+    text-shadow: 2px 2px #222;
+color: #fff;
+    background-color: #000;
+    padding: 10px;
+    border-radius: 8px;
+
+}
+
+h2 {
+    font-family: 'Roboto Slab', serif;
+    color: #fff;
+    background-color: #000;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px #222;
+    display: inline-block;
+}
+
+.section {
+    display: none;
+    animation: fadeIn 0.8s;
+}
+
+.bloque {
+    background: rgba(255,255,255,1);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-style: bold;
+    line-height: 1.6;
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+}
+
+button {
+    margin-top: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #525252;
+    color: #fff;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #c95b5b;
+}
+
+#poemaFinal {
+    background: rgba(255,255,255,0.95);
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-style: bold;
+}
+
+textarea {
+    width: 100%;
+    min-height: 80px;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Nathy Peluso</h1>
+
+<!-- Sección 1 -->
+<div id="seccion1" class="section" style="display:block;">
+  <h2>1 — Cómo inicia</h2>
+  <div class="bloque">
+    <pre>Una baldosa floja,
+un caminar cansado,
+un tropiezo desprevenido,
+piso mierda,
+pisar mierda trae suerte, decía mamá,
+pero nunca me dijo cuánta.</pre>
+    <button onclick="elegir('1A')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Camino por algún pasaje
+escondido de Buenos Aires
+que ahora cruje de dolor
+Últimamente, se nos nota desenamorados
+y eso que sé de desamor.</pre>
+    <button onclick="elegir('1B')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Hace un tiempo la ciudad
+cuesta como nunca
+cuesta arriba, entre pies cansados
+y cuerpos rotos,
+hacinados en las esquinas</pre>
+    <button onclick="elegir('1C')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Las grietas de Buenos Aires
+supuran podredumbre desde los adentros
+tratando de exorcizar lo que la enfermó
+pero lo putrefacto no es tan fácil de combatir.
+Si lo sabrá la ciudad.</pre>
+    <button onclick="elegir('1D')">Elegir este bloque</button>
+  </div>
+</div>
+
+<!-- Secciones 2, 3, 4 y 5 siguen igual, solo cambiando el h2 igual -->
+
+<div id="seccion2" class="section">
+  <h2>2 — Lo que sucedió</h2>
+  <div class="bloque">
+    <pre>De pie en el medio de una avenida ancha
+o sin rumbo dentro de un laberinto mítico,
+Aceptando que hay rincones
+que jamás llegaré a explorar</pre>
+    <button onclick="elegir('2A')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Sus besos solían tener un suspiro
+de medialunas con café con leche
+mientras que su cuello
+destilaba aroma a jacarandá en septiembre
+ahora opacado por pólvora.</pre>
+    <button onclick="elegir('2B')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Los subtes, conductores de ganado,
+son fábrica de tristezas
+donde manos sin fin, una tras otra,
+ruegan por esperanza.</pre>
+    <button onclick="elegir('2C')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>De noche las bestias salen
+a transitar en su libertad absoluta
+La ciudad que nunca duerme
+se transforma en la que ya no sueña.</pre>
+    <button onclick="elegir('2D')">Elegir este bloque</button>
+  </div>
+</div>
+
+<!-- Sección 3 -->
+<div id="seccion3" class="section">
+  <h2>3 — Lo que cargo</h2>
+  <div class="bloque">
+    <pre>¿Sabrá ella de mis penumbras?
+¿Sabrá que sus faroles no llegan a mi alma?
+La veo y la siento, pero ya no la reconozco.</pre>
+    <button onclick="elegir('3A')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>¿Será que el amor también se desvanece
+cuando se trata de ciudades?
+¿Seré ingenuo por pretender reconquistarla?
+En el fondo sé que su alma sigue intacta.</pre>
+    <button onclick="elegir('3B')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>¿Quién camina sus calles
+con el paso doblado y cansado?
+¿Quiénes la dañaron tanto como para que
+su venganza sea nuestra miseria?
+Camino y camino y nunca llego a destino.</pre>
+    <button onclick="elegir('3C')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>¿Sentirá ella la herida punzante
+que emana sangre entre caminitos y adoquines?
+¿Sabrá sobre las heridas de aquellos
+que yacemos en sus infortunios?
+Intento levantarme pero vuelvo a caer.</pre>
+    <button onclick="elegir('3D')">Elegir este bloque</button>
+  </div>
+</div>
+
+<!-- Sección 4 -->
+<div id="seccion4" class="section">
+  <h2>4 — Lo que dejo ir</h2>
+  <div class="bloque">
+    <pre>La noche me acarició de nuevo
+y me dijo al oído que debo dejarla ir.</pre>
+    <button onclick="elegir('4A')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Sin embargo aún añora mis caricias
+rogando no estar sola esta noche.</pre>
+    <button onclick="elegir('4B')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Seguiremos deambulando su cemento
+aun con el peso de nuestra carne muerta.</pre>
+    <button onclick="elegir('4C')">Elegir este bloque</button>
+  </div>
+  <div class="bloque">
+    <pre>Dejo que sus entrañas me devoren
+y me hago uno con ella.</pre>
+    <button onclick="elegir('4D')">Elegir este bloque</button>
+  </div>
+</div>
+
+<!-- Sección 5 -->
+<div id="seccion5" class="section">
+  <h2>5 — El Final</h2>
+  <textarea id="finalTexto" placeholder="Escribí tu final aquí..."></textarea>
+  <br>
+  <button onclick="mostrarPoema()">Ver Poema Completo</button>
+</div>
+
+<!-- Poema final -->
+<div id="poemaFinal" class="section">
+  <h2>Tu poema:</h2>
+  <pre id="poemaTexto"></pre>
+  <button onclick="exportarJPG()">Exportar a JPG</button>
+  <button onclick="reiniciar()">Reiniciar</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+// JS igual que antes (sin cambios)
+const bloques = {
+  "1A": `Una baldosa floja,
+un caminar cansado,
+un tropiezo desprevenido,
+piso mierda,
+pisar mierda trae suerte, decía mamá,
+pero nunca me dijo cuánta.`,
+  "1B": `Camino por algún pasaje
+escondido de Buenos Aires
+que ahora cruje de dolor
+Últimamente, se nos nota desenamorados
+y eso que sé de desamor.`,
+  "1C": `Hace un tiempo la ciudad
+cuesta como nunca
+cuesta arriba, entre pies cansados
+y cuerpos rotos,
+hacinados en las esquinas`,
+  "1D": `Las grietas de Buenos Aires
+supuran podredumbre desde los adentros
+tratando de exorcizar lo que la enfermó
+pero lo putrefacto no es tan fácil de combatir.
+Si lo sabrá la ciudad.`,
+  "2A": `De pie en el medio de una avenida ancha
+o sin rumbo dentro de un laberinto mítico,
+Aceptando que hay rincones
+que jamás llegaré a explorar`,
+  "2B": `Sus besos solían tener un suspiro
+de medialunas con café con leche
+mientras que su cuello
+destilaba aroma a jacarandá en septiembre
+ahora opacado por pólvora.`,
+  "2C": `Los subtes, conductores de ganado,
+son fábrica de tristezas
+donde manos sin fin, una tras otra,
+ruegan por esperanza.`,
+  "2D": `De noche las bestias salen
+a transitar en su libertad absoluta
+La ciudad que nunca duerme
+se transforma en la que ya no sueña.`,
+  "3A": `¿Sabrá ella de mis penumbras?
+¿Sabrá que sus faroles no llegan a mi alma?
+La veo y la siento, pero ya no la reconozco.`,
+  "3B": `¿Será que el amor también se desvanece
+cuando se trata de ciudades?
+¿Seré ingenuo por pretender reconquistarla?
+En el fondo sé que su alma sigue intacta.`,
+  "3C": `¿Quién camina sus calles
+con el paso doblado y cansado?
+¿Quiénes la dañaron tanto como para que
+su venganza sea nuestra miseria?
+Camino y camino y nunca llego a destino.`,
+  "3D": `¿Sentirá ella la herida punzante
+que emana sangre entre caminitos y adoquines?
+¿Sabrá sobre las heridas de aquellos
+que yacemos en sus infortunios?
+Intento levantarme pero vuelvo a caer.`,
+  "4A": `La noche me acarició de nuevo
+y me dijo al oído que debo dejarla ir.`,
+  "4B": `Sin embargo aún añora mis caricias
+rogando no estar sola esta noche.`,
+  "4C": `Seguiremos deambulando su cemento
+aun con el peso de nuestra carne muerta.`,
+  "4D": `Dejo que sus entrañas me devoren
+y me hago uno con ella.`
+};
+
+let seleccion = {};
+
+function elegir(opcion) {
+  const seccion = opcion.charAt(0);
+  seleccion[seccion] = bloques[opcion];
+
+  document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+
+  if (seccion === "1") document.getElementById("seccion2").style.display = "block";
+  if (seccion === "2") document.getElementById("seccion3").style.display = "block";
+  if (seccion === "3") document.getElementById("seccion4").style.display = "block";
+  if (seccion === "4") document.getElementById("seccion5").style.display = "block";
+}
+
+function mostrarPoema() {
+  document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+
+  const final = document.getElementById("finalTexto").value;
+
+  const poemaFinal = document.getElementById("poemaFinal");
+  poemaFinal.style.display = "block";
+
+  document.getElementById("poemaTexto").innerText =
+      seleccion["1"] + "\n\n" +
+      seleccion["2"] + "\n\n" +
+      seleccion["3"] + "\n\n" +
+      seleccion["4"] + "\n\n" +
+      (final ? final : "");
+}
+
+function reiniciar() {
+  location.reload();
+}
+
+function exportarJPG() {
+  const tempDiv = document.createElement('div');
+  tempDiv.style.width = '800px';
+  tempDiv.style.padding = '30px';
+  tempDiv.style.fontFamily = 'Playfair Display, serif';
+  tempDiv.style.background = '#fff';
+  tempDiv.style.color = '#222';
+  tempDiv.style.whiteSpace = 'pre-wrap';
+  tempDiv.style.lineHeight = '1.6';
+  tempDiv.style.fontSize = '18px';
+  tempDiv.innerText = document.getElementById('poemaTexto').innerText;
+  tempDiv.style.position = 'absolute';
+  tempDiv.style.left = '-9999px';
+  document.body.appendChild(tempDiv);
+
+  html2canvas(tempDiv, {scale: 2}).then(canvas => {
+    const link = document.createElement("a");
+    link.download = "mi_poema.png";
+    link.href = canvas.toDataURL("image/png");
+    link.click();
+    document.body.removeChild(tempDiv);
+  });
+}
+</script>
+</body>
+</html>
